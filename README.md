@@ -6,12 +6,7 @@ Two React apps that fetch and display 10 user profiles from JSONPlaceholder with
 - Assignment 1: React basics + Bootstrap.
 - Assignment 2: Ant Design + responsive grid + edit modal.
 
-## Tech
-- React (Create React App)
-- Data: https://jsonplaceholder.typicode.com/users
-- Avatars: `https://api.dicebear.com/6.x/avataaars/svg?seed={username}&mood=happy`
-- A1: Bootstrap 4 (CDN), SpinKit
-- A2: Ant Design, Ant Icons, SpinKit
+
 
 ## Structure
 - `Assignment 1/` (CRA)
@@ -48,11 +43,4 @@ Two React apps that fetch and display 10 user profiles from JSONPlaceholder with
   - `npm install`
   - `npm start`
 
-## Deploy (Vercel)
-```bash
-npm install -g vercel
-npm run build
-cd build
-vercel --prod
-```
 ```
